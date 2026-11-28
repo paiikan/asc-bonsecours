@@ -6,7 +6,7 @@
   "clubLogo": "2024-08-21-58a11b0c-1d13-4285-a9f6-899cae5a14e2",
   "equipes": 16,
   "matchs": 91,
-  "majSite": "2026-11-27T23:34:01.296Z"
+  "majSite": "2026-11-28T17:39:23.021Z"
  },
  "equipes": [
   {
@@ -137,7 +137,7 @@
    "coupe": false,
    "phase": "-11 MASCULINS CHAMPIONNAT 76 - PHASE 1 - BRASSAGE DEBUTANT",
    "poule": "POULE 7",
-   "majFFHB": "2026-11-27 12:05:12.000",
+   "majFFHB": "2026-11-28 08:58:44.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/11-masculins-championnat-76-33077/equipe-2216717/",
    "rang": 1,
    "classement": [
@@ -157,6 +157,20 @@
     },
     {
      "place": 2,
+     "equipe": "DEVILLE MAROMME HB 1",
+     "points": 8,
+     "joue": 4,
+     "gagne": 2,
+     "nul": 0,
+     "perdu": 2,
+     "bp": 68,
+     "bc": 78,
+     "diff": -10,
+     "logo": "2024-07-08-5c1e1e14-d7a1-4309-ac17-e5f0061d8a51",
+     "nous": false
+    },
+    {
+     "place": 3,
      "equipe": "HBC BELBEUF PLATEAU EST",
      "points": 7,
      "joue": 3,
@@ -170,30 +184,16 @@
      "nous": false
     },
     {
-     "place": 3,
-     "equipe": "DEVILLE MAROMME HB 1",
-     "points": 5,
-     "joue": 3,
-     "gagne": 1,
-     "nul": 0,
-     "perdu": 2,
-     "bp": 48,
-     "bc": 69,
-     "diff": -21,
-     "logo": "2024-07-08-5c1e1e14-d7a1-4309-ac17-e5f0061d8a51",
-     "nous": false
-    },
-    {
      "place": 4,
      "equipe": "GCO BIHOREL 3",
-     "points": 3,
-     "joue": 3,
+     "points": 4,
+     "joue": 4,
      "gagne": 0,
      "nul": 0,
-     "perdu": 3,
-     "bp": 21,
-     "bc": 89,
-     "diff": -68,
+     "perdu": 4,
+     "bp": 30,
+     "bc": 109,
+     "diff": -79,
      "logo": "2021-07-12-0391a4cd-f5f8-4e97-83c6-5df417264f8a",
      "nous": false
     }
@@ -224,7 +224,7 @@
    "coupe": false,
    "phase": "-15 MASCULINS CHAMPIONNAT 76 - PHASE 1 - BRASSAGE",
    "poule": "POULE 6",
-   "majFFHB": "2026-11-27 19:24:06.000",
+   "majFFHB": "2026-11-28 08:58:20.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/15-masculins-championnat-76-32964/equipe-2217046/",
    "rang": 1,
    "classement": [
@@ -568,7 +568,7 @@
    "coupe": false,
    "phase": "+16ANS MASCULIN HONNEUR",
    "poule": "POULE C",
-   "majFFHB": "2026-11-27 20:00:54.000",
+   "majFFHB": "2026-11-28 09:57:31.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/16ans-masculin-honneur-32322/equipe-2118211/",
    "rang": 2,
    "classement": [
@@ -767,7 +767,7 @@
    "coupe": false,
    "phase": "-17 MASCULINS CHAMPIONNAT 76 - PHASE 1 - BRASSAGE",
    "poule": "POULE UNIQUE",
-   "majFFHB": "2026-11-25 13:48:49.000",
+   "majFFHB": "2026-11-28 11:52:30.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/17-masculins-championnat-76-32963/equipe-2217122/",
    "rang": 4,
    "classement": [
