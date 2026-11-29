@@ -6,7 +6,7 @@
   "clubLogo": "2024-08-21-58a11b0c-1d13-4285-a9f6-899cae5a14e2",
   "equipes": 16,
   "matchs": 91,
-  "majSite": "2026-11-28T23:46:26.495Z"
+  "majSite": "2026-11-29T07:42:59.950Z"
  },
  "equipes": [
   {
@@ -224,7 +224,7 @@
    "coupe": false,
    "phase": "-15 MASCULINS CHAMPIONNAT 76 - PHASE 1 - BRASSAGE",
    "poule": "POULE 6",
-   "majFFHB": "2026-11-28 20:43:35.000",
+   "majFFHB": "2026-11-28 21:19:55.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/15-masculins-championnat-76-32964/equipe-2217046/",
    "rang": 1,
    "classement": [
@@ -384,7 +384,7 @@
    "coupe": false,
    "phase": "+16 1ERE DIV MASCULINE 76",
    "poule": "POULE UNIQUE",
-   "majFFHB": "2026-11-28 20:50:10.000",
+   "majFFHB": "2026-11-29 06:43:06.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/16-1ere-div-masculine-76-32853/equipe-2168398/",
    "rang": 9,
    "classement": [
@@ -568,7 +568,7 @@
    "coupe": false,
    "phase": "+16ANS MASCULIN HONNEUR",
    "poule": "POULE C",
-   "majFFHB": "2026-11-28 20:38:19.000",
+   "majFFHB": "2026-11-29 07:01:29.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/16ans-masculin-honneur-32322/equipe-2118211/",
    "rang": 3,
    "classement": [
@@ -630,6 +630,20 @@
     },
     {
      "place": 5,
+     "equipe": "BRIONNE HB",
+     "points": 16,
+     "joue": 7,
+     "gagne": 4,
+     "nul": 1,
+     "perdu": 2,
+     "bp": 217,
+     "bc": 204,
+     "diff": 13,
+     "logo": "2022-06-09-a89e51a6-938f-489a-9dce-61e11554a95c",
+     "nous": false
+    },
+    {
+     "place": 6,
      "equipe": "DEVILLE MAROMME HB 2",
      "points": 14,
      "joue": 7,
@@ -640,20 +654,6 @@
      "bc": 236,
      "diff": -16,
      "logo": "2024-07-08-5c1e1e14-d7a1-4309-ac17-e5f0061d8a51",
-     "nous": false
-    },
-    {
-     "place": 6,
-     "equipe": "BRIONNE HB",
-     "points": 13,
-     "joue": 6,
-     "gagne": 3,
-     "nul": 1,
-     "perdu": 2,
-     "bp": 187,
-     "bc": 179,
-     "diff": 8,
-     "logo": "2022-06-09-a89e51a6-938f-489a-9dce-61e11554a95c",
      "nous": false
     },
     {
@@ -715,14 +715,14 @@
     {
      "place": 11,
      "equipe": "A MALAUNAY/LE HOULME HB",
-     "points": 8,
-     "joue": 6,
+     "points": 9,
+     "joue": 7,
      "gagne": 1,
      "nul": 0,
-     "perdu": 5,
-     "bp": 163,
-     "bc": 192,
-     "diff": -29,
+     "perdu": 6,
+     "bp": 188,
+     "bc": 222,
+     "diff": -34,
      "logo": "2025-01-06-013f856f-816b-49de-829c-366af741d914",
      "nous": false
     },
