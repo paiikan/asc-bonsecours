@@ -6,7 +6,7 @@
   "clubLogo": "2024-08-21-58a11b0c-1d13-4285-a9f6-899cae5a14e2",
   "equipes": 16,
   "matchs": 91,
-  "majSite": "2026-11-29T07:42:59.950Z"
+  "majSite": "2026-11-29T17:59:22.173Z"
  },
  "equipes": [
   {
@@ -384,7 +384,7 @@
    "coupe": false,
    "phase": "+16 1ERE DIV MASCULINE 76",
    "poule": "POULE UNIQUE",
-   "majFFHB": "2026-11-29 06:43:06.000",
+   "majFFHB": "2026-11-29 15:56:04.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/16-1ere-div-masculine-76-32853/equipe-2168398/",
    "rang": 9,
    "classement": [
@@ -404,6 +404,20 @@
     },
     {
      "place": 2,
+     "equipe": "MONTIVILLIERS HB 2",
+     "points": 19,
+     "joue": 7,
+     "gagne": 6,
+     "nul": 0,
+     "perdu": 1,
+     "bp": 254,
+     "bc": 199,
+     "diff": 55,
+     "logo": "2020-09-16-febae6f6-8b91-4c57-ab92-cd1119ca5ab0",
+     "nous": false
+    },
+    {
+     "place": 3,
      "equipe": "STADE SOTTEVILLAIS CC 2",
      "points": 19,
      "joue": 7,
@@ -417,7 +431,7 @@
      "nous": false
     },
     {
-     "place": 3,
+     "place": 4,
      "equipe": "MONTVILLE HB 1",
      "points": 17,
      "joue": 7,
@@ -428,20 +442,6 @@
      "bc": 212,
      "diff": 37,
      "logo": "2023-02-26-3f9113b4-9f9d-44b4-9063-e8ec9d1b2716",
-     "nous": false
-    },
-    {
-     "place": 4,
-     "equipe": "MONTIVILLIERS HB 2",
-     "points": 16,
-     "joue": 6,
-     "gagne": 5,
-     "nul": 0,
-     "perdu": 1,
-     "bp": 222,
-     "bc": 176,
-     "diff": 46,
-     "logo": "2020-09-16-febae6f6-8b91-4c57-ab92-cd1119ca5ab0",
      "nous": false
     },
     {
@@ -545,14 +545,14 @@
     {
      "place": 12,
      "equipe": "E LILLEBONNE/GRAVENCHON 2",
-     "points": 6,
-     "joue": 6,
+     "points": 7,
+     "joue": 7,
      "gagne": 0,
      "nul": 0,
-     "perdu": 6,
-     "bp": 132,
-     "bc": 223,
-     "diff": -91,
+     "perdu": 7,
+     "bp": 155,
+     "bc": 255,
+     "diff": -100,
      "logo": "",
      "nous": false
     }
@@ -568,12 +568,26 @@
    "coupe": false,
    "phase": "+16ANS MASCULIN HONNEUR",
    "poule": "POULE C",
-   "majFFHB": "2026-11-29 07:01:29.000",
+   "majFFHB": "2026-11-29 17:41:56.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/16ans-masculin-honneur-32322/equipe-2118211/",
    "rang": 3,
    "classement": [
     {
      "place": 1,
+     "equipe": "E VAL DE REUIL LOUVIERS HB 2",
+     "points": 21,
+     "joue": 7,
+     "gagne": 7,
+     "nul": 0,
+     "perdu": 0,
+     "bp": 223,
+     "bc": 157,
+     "diff": 66,
+     "logo": "2019-09-06-6d85e8a7-5f5b-4211-b8b2-6d0527464158",
+     "nous": false
+    },
+    {
+     "place": 2,
      "equipe": "CA LISIEUX HB",
      "points": 19,
      "joue": 7,
@@ -587,30 +601,16 @@
      "nous": false
     },
     {
-     "place": 2,
-     "equipe": "E VAL DE REUIL LOUVIERS HB 2",
-     "points": 18,
-     "joue": 6,
-     "gagne": 6,
-     "nul": 0,
-     "perdu": 0,
-     "bp": 188,
-     "bc": 141,
-     "diff": 47,
-     "logo": "2019-09-06-6d85e8a7-5f5b-4211-b8b2-6d0527464158",
-     "nous": false
-    },
-    {
      "place": 3,
      "equipe": "A.S.C. BONSECOURS",
-     "points": 16,
-     "joue": 6,
-     "gagne": 5,
+     "points": 19,
+     "joue": 7,
+     "gagne": 6,
      "nul": 0,
      "perdu": 1,
-     "bp": 197,
-     "bc": 160,
-     "diff": 37,
+     "bp": 228,
+     "bc": 185,
+     "diff": 43,
      "logo": "2024-08-21-58a11b0c-1d13-4285-a9f6-899cae5a14e2",
      "nous": true
     },
@@ -686,6 +686,20 @@
     },
     {
      "place": 9,
+     "equipe": "STADE VALERIQUAIS HB 3",
+     "points": 10,
+     "joue": 7,
+     "gagne": 1,
+     "nul": 1,
+     "perdu": 5,
+     "bp": 167,
+     "bc": 241,
+     "diff": -74,
+     "logo": "2024-06-18-34c61746-9d2e-4791-8d79-ffecb122cb48",
+     "nous": false
+    },
+    {
+     "place": 10,
      "equipe": "HBC GAILLON AUBEVOYE",
      "points": 9,
      "joue": 7,
@@ -696,20 +710,6 @@
      "bc": 261,
      "diff": -50,
      "logo": "2017-09-02-a6cbc6e9-e4e9-4221-a471-9f7f1fa94ad4",
-     "nous": false
-    },
-    {
-     "place": 10,
-     "equipe": "STADE VALERIQUAIS HB 3",
-     "points": 9,
-     "joue": 6,
-     "gagne": 1,
-     "nul": 1,
-     "perdu": 4,
-     "bp": 151,
-     "bc": 206,
-     "diff": -55,
-     "logo": "2024-06-18-34c61746-9d2e-4791-8d79-ffecb122cb48",
      "nous": false
     },
     {
@@ -729,14 +729,14 @@
     {
      "place": 12,
      "equipe": "US GRAVIGNY MISEREY SPORTS HB",
-     "points": 3,
-     "joue": 6,
+     "points": 4,
+     "joue": 7,
      "gagne": 1,
      "nul": 1,
-     "perdu": 4,
-     "bp": 159,
-     "bc": 169,
-     "diff": -10,
+     "perdu": 5,
+     "bp": 184,
+     "bc": 200,
+     "diff": -16,
      "logo": "2025-04-21-8fdf6a0c-0090-4cc5-8bde-2effb4909239",
      "nous": false
     }
@@ -1484,7 +1484,10 @@
    "dom": false,
    "adv": "US GRAVIGNY MISEREY SPORTS HB",
    "advLogo": "2025-04-21-8fdf6a0c-0090-4cc5-8bde-2effb4909239",
-   "score": null,
+   "score": [
+    31,
+    25
+   ],
    "forfait": null
   },
   {
