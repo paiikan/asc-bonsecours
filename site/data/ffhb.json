@@ -6,7 +6,7 @@
   "clubLogo": "2024-08-21-58a11b0c-1d13-4285-a9f6-899cae5a14e2",
   "equipes": 16,
   "matchs": 91,
-  "majSite": "2026-11-29T17:59:22.173Z"
+  "majSite": "2026-11-30T00:28:45.203Z"
  },
  "equipes": [
   {
@@ -384,9 +384,9 @@
    "coupe": false,
    "phase": "+16 1ERE DIV MASCULINE 76",
    "poule": "POULE UNIQUE",
-   "majFFHB": "2026-11-29 15:56:04.000",
+   "majFFHB": "2026-11-29 23:32:39.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/16-1ere-div-masculine-76-32853/equipe-2168398/",
-   "rang": 9,
+   "rang": 10,
    "classement": [
     {
      "place": 1,
@@ -488,6 +488,20 @@
     },
     {
      "place": 8,
+     "equipe": "ES AUMALE 1",
+     "points": 13,
+     "joue": 7,
+     "gagne": 3,
+     "nul": 0,
+     "perdu": 4,
+     "bp": 191,
+     "bc": 205,
+     "diff": -14,
+     "logo": "2024-08-06-5a0e50a5-357f-44d5-8b85-7e73fa0ce160",
+     "nous": false
+    },
+    {
+     "place": 9,
      "equipe": "HBC YVETOT 2",
      "points": 11,
      "joue": 7,
@@ -501,32 +515,18 @@
      "nous": false
     },
     {
-     "place": 9,
+     "place": 10,
      "equipe": "ASC BONSECOURS 2",
-     "points": 10,
-     "joue": 6,
+     "points": 11,
+     "joue": 7,
      "gagne": 2,
      "nul": 0,
-     "perdu": 4,
-     "bp": 167,
-     "bc": 170,
-     "diff": -3,
+     "perdu": 5,
+     "bp": 190,
+     "bc": 195,
+     "diff": -5,
      "logo": "2024-08-21-58a11b0c-1d13-4285-a9f6-899cae5a14e2",
      "nous": true
-    },
-    {
-     "place": 10,
-     "equipe": "ES AUMALE 1",
-     "points": 10,
-     "joue": 6,
-     "gagne": 2,
-     "nul": 0,
-     "perdu": 4,
-     "bp": 166,
-     "bc": 182,
-     "diff": -16,
-     "logo": "2024-08-06-5a0e50a5-357f-44d5-8b85-7e73fa0ce160",
-     "nous": false
     },
     {
      "place": 11,
@@ -568,7 +568,7 @@
    "coupe": false,
    "phase": "+16ANS MASCULIN HONNEUR",
    "poule": "POULE C",
-   "majFFHB": "2026-11-29 17:41:56.000",
+   "majFFHB": "2026-11-29 20:12:30.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/16ans-masculin-honneur-32322/equipe-2118211/",
    "rang": 3,
    "classement": [
@@ -767,7 +767,7 @@
    "coupe": false,
    "phase": "-17 MASCULINS CHAMPIONNAT 76 - PHASE 1 - BRASSAGE",
    "poule": "POULE UNIQUE",
-   "majFFHB": "2026-11-28 11:52:30.000",
+   "majFFHB": "2026-11-29 17:51:46.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/17-masculins-championnat-76-32963/equipe-2217122/",
    "rang": 4,
    "classement": [
@@ -1498,7 +1498,10 @@
    "dom": false,
    "adv": "ES AUMALE 1",
    "advLogo": "2024-08-06-5a0e50a5-357f-44d5-8b85-7e73fa0ce160",
-   "score": null,
+   "score": [
+    23,
+    25
+   ],
    "forfait": null
   },
   {
