@@ -6,7 +6,7 @@
   "clubLogo": "2024-08-21-58a11b0c-1d13-4285-a9f6-899cae5a14e2",
   "equipes": 16,
   "matchs": 91,
-  "majSite": "2026-12-04T22:37:43.206Z"
+  "majSite": "2026-12-05T18:11:54.700Z"
  },
  "equipes": [
   {
@@ -137,26 +137,40 @@
    "coupe": false,
    "phase": "-11 MASCULINS CHAMPIONNAT 76 - PHASE 1 - BRASSAGE DEBUTANT",
    "poule": "POULE 7",
-   "majFFHB": "2026-12-03 19:56:31.000",
+   "majFFHB": "2026-12-05 16:36:44.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/11-masculins-championnat-76-33077/equipe-2216717/",
    "rang": 1,
    "classement": [
     {
      "place": 1,
      "equipe": "ASC BONSECOURS",
-     "points": 9,
-     "joue": 3,
-     "gagne": 3,
+     "points": 12,
+     "joue": 4,
+     "gagne": 4,
      "nul": 0,
      "perdu": 0,
-     "bp": 102,
-     "bc": 23,
-     "diff": 79,
+     "bp": 126,
+     "bc": 44,
+     "diff": 82,
      "logo": "2024-08-21-58a11b0c-1d13-4285-a9f6-899cae5a14e2",
      "nous": true
     },
     {
      "place": 2,
+     "equipe": "HBC BELBEUF PLATEAU EST",
+     "points": 8,
+     "joue": 4,
+     "gagne": 2,
+     "nul": 0,
+     "perdu": 2,
+     "bp": 76,
+     "bc": 69,
+     "diff": 7,
+     "logo": "2024-06-08-f45b7068-7fc4-4a25-845f-a092eb4f21b5",
+     "nous": false
+    },
+    {
+     "place": 3,
      "equipe": "DEVILLE MAROMME HB 1",
      "points": 8,
      "joue": 4,
@@ -167,20 +181,6 @@
      "bc": 78,
      "diff": -10,
      "logo": "2024-07-08-5c1e1e14-d7a1-4309-ac17-e5f0061d8a51",
-     "nous": false
-    },
-    {
-     "place": 3,
-     "equipe": "HBC BELBEUF PLATEAU EST",
-     "points": 7,
-     "joue": 3,
-     "gagne": 2,
-     "nul": 0,
-     "perdu": 1,
-     "bp": 55,
-     "bc": 45,
-     "diff": 10,
-     "logo": "2024-06-08-f45b7068-7fc4-4a25-845f-a092eb4f21b5",
      "nous": false
     },
     {
@@ -224,7 +224,7 @@
    "coupe": false,
    "phase": "-15 MASCULINS CHAMPIONNAT 76 - PHASE 1 - BRASSAGE",
    "poule": "POULE 6",
-   "majFFHB": "2026-12-04 10:22:53.000",
+   "majFFHB": "2026-12-05 16:18:21.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/15-masculins-championnat-76-32964/equipe-2217046/",
    "rang": 1,
    "classement": [
@@ -311,7 +311,7 @@
    "coupe": false,
    "phase": "-13 MASCULINS CHAMPIONNAT 76 - PHASE 1 - BRASSAGE CONFIRME",
    "poule": "POULE 3",
-   "majFFHB": "2026-12-01 16:53:26.000",
+   "majFFHB": "2026-12-05 16:22:18.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/13-masculins-championnat-76-32965/equipe-2216791/",
    "rang": 1,
    "classement": [
@@ -384,7 +384,7 @@
    "coupe": false,
    "phase": "+16 1ERE DIV MASCULINE 76",
    "poule": "POULE UNIQUE",
-   "majFFHB": "2026-12-03 15:17:31.000",
+   "majFFHB": "2026-12-05 14:36:06.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/16-1ere-div-masculine-76-32853/equipe-2168398/",
    "rang": 10,
    "classement": [
@@ -568,7 +568,7 @@
    "coupe": false,
    "phase": "+16ANS MASCULIN HONNEUR",
    "poule": "POULE C",
-   "majFFHB": "2026-12-04 06:32:42.000",
+   "majFFHB": "2026-12-05 15:02:30.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/16ans-masculin-honneur-32322/equipe-2118211/",
    "rang": 3,
    "classement": [
@@ -767,9 +767,9 @@
    "coupe": false,
    "phase": "-17 MASCULINS CHAMPIONNAT 76 - PHASE 1 - BRASSAGE",
    "poule": "POULE UNIQUE",
-   "majFFHB": "2026-12-04 18:37:30.000",
+   "majFFHB": "2026-12-05 17:21:40.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/17-masculins-championnat-76-32963/equipe-2217122/",
-   "rang": 4,
+   "rang": 2,
    "classement": [
     {
      "place": 1,
@@ -787,6 +787,20 @@
     },
     {
      "place": 2,
+     "equipe": "ASC BONSECOURS",
+     "points": 7,
+     "joue": 3,
+     "gagne": 2,
+     "nul": 0,
+     "perdu": 1,
+     "bp": 88,
+     "bc": 81,
+     "diff": 7,
+     "logo": "2024-08-21-58a11b0c-1d13-4285-a9f6-899cae5a14e2",
+     "nous": true
+    },
+    {
+     "place": 3,
      "equipe": "DEVILLE MAROMME HB 2",
      "points": 7,
      "joue": 3,
@@ -800,7 +814,21 @@
      "nous": false
     },
     {
-     "place": 3,
+     "place": 4,
+     "equipe": "CJ DOUDEVILLE",
+     "points": 6,
+     "joue": 3,
+     "gagne": 1,
+     "nul": 1,
+     "perdu": 1,
+     "bp": 91,
+     "bc": 91,
+     "diff": 0,
+     "logo": "2023-09-12-ce440a5e-4a0a-4983-a042-4681b1dd89fa",
+     "nous": false
+    },
+    {
+     "place": 5,
      "equipe": "E MONTIVILLIERS/GONFREVILLE 3",
      "points": 4,
      "joue": 2,
@@ -814,58 +842,30 @@
      "nous": false
     },
     {
-     "place": 4,
-     "equipe": "ASC BONSECOURS",
-     "points": 4,
-     "joue": 2,
-     "gagne": 1,
-     "nul": 0,
-     "perdu": 1,
-     "bp": 57,
-     "bc": 58,
-     "diff": -1,
-     "logo": "2024-08-21-58a11b0c-1d13-4285-a9f6-899cae5a14e2",
-     "nous": true
-    },
-    {
-     "place": 5,
-     "equipe": "ST LEONARD HB 2",
-     "points": 3,
-     "joue": 2,
-     "gagne": 0,
-     "nul": 1,
-     "perdu": 1,
-     "bp": 61,
-     "bc": 67,
-     "diff": -6,
-     "logo": "2026-07-24-a3a143d5-00f5-46d0-aa88-769c74dc213f",
-     "nous": false
-    },
-    {
      "place": 6,
-     "equipe": "CJ DOUDEVILLE",
-     "points": 3,
-     "joue": 2,
+     "equipe": "ST LEONARD HB 2",
+     "points": 4,
+     "joue": 3,
      "gagne": 0,
      "nul": 1,
-     "perdu": 1,
-     "bp": 50,
-     "bc": 56,
-     "diff": -6,
-     "logo": "2023-09-12-ce440a5e-4a0a-4983-a042-4681b1dd89fa",
+     "perdu": 2,
+     "bp": 96,
+     "bc": 108,
+     "diff": -12,
+     "logo": "2026-07-24-a3a143d5-00f5-46d0-aa88-769c74dc213f",
      "nous": false
     },
     {
      "place": 7,
      "equipe": "HBC LONDINIERES",
-     "points": 2,
-     "joue": 2,
+     "points": 3,
+     "joue": 3,
      "gagne": 0,
      "nul": 0,
-     "perdu": 2,
-     "bp": 64,
-     "bc": 85,
-     "diff": -21,
+     "perdu": 3,
+     "bp": 87,
+     "bc": 116,
+     "diff": -29,
      "logo": "2025-07-09-6fe969ae-4201-4036-86b9-f31635f86a8c",
      "nous": false
     },
@@ -1512,7 +1512,10 @@
    "dom": false,
    "adv": "HBC LONDINIERES",
    "advLogo": "2025-07-09-6fe969ae-4201-4036-86b9-f31635f86a8c",
-   "score": null,
+   "score": [
+    31,
+    23
+   ],
    "forfait": null
   },
   {
@@ -1523,7 +1526,10 @@
    "dom": false,
    "adv": "HBC BELBEUF PLATEAU EST",
    "advLogo": "2024-06-08-f45b7068-7fc4-4a25-845f-a092eb4f21b5",
-   "score": null,
+   "score": [
+    24,
+    21
+   ],
    "forfait": null
   },
   {
