@@ -6,7 +6,7 @@
   "clubLogo": "2024-08-21-58a11b0c-1d13-4285-a9f6-899cae5a14e2",
   "equipes": 16,
   "matchs": 91,
-  "majSite": "2026-12-06T00:16:41.347Z"
+  "majSite": "2026-12-06T07:50:03.466Z"
  },
  "equipes": [
   {
@@ -384,7 +384,7 @@
    "coupe": false,
    "phase": "+16 1ERE DIV MASCULINE 76",
    "poule": "POULE UNIQUE",
-   "majFFHB": "2026-12-05 23:34:23.000",
+   "majFFHB": "2026-12-06 06:57:57.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/16-1ere-div-masculine-76-32853/equipe-2168398/",
    "rang": 9,
    "classement": [
@@ -568,12 +568,26 @@
    "coupe": false,
    "phase": "+16ANS MASCULIN HONNEUR",
    "poule": "POULE C",
-   "majFFHB": "2026-12-05 23:51:33.000",
+   "majFFHB": "2026-12-06 07:02:43.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/16ans-masculin-honneur-32322/equipe-2118211/",
-   "rang": 1,
+   "rang": 2,
    "classement": [
     {
      "place": 1,
+     "equipe": "E VAL DE REUIL LOUVIERS HB 2",
+     "points": 24,
+     "joue": 8,
+     "gagne": 8,
+     "nul": 0,
+     "perdu": 0,
+     "bp": 255,
+     "bc": 184,
+     "diff": 71,
+     "logo": "2019-09-06-6d85e8a7-5f5b-4211-b8b2-6d0527464158",
+     "nous": false
+    },
+    {
+     "place": 2,
      "equipe": "A.S.C. BONSECOURS",
      "points": 22,
      "joue": 8,
@@ -585,20 +599,6 @@
      "diff": 47,
      "logo": "2024-08-21-58a11b0c-1d13-4285-a9f6-899cae5a14e2",
      "nous": true
-    },
-    {
-     "place": 2,
-     "equipe": "E VAL DE REUIL LOUVIERS HB 2",
-     "points": 21,
-     "joue": 7,
-     "gagne": 7,
-     "nul": 0,
-     "perdu": 0,
-     "bp": 223,
-     "bc": 157,
-     "diff": 66,
-     "logo": "2019-09-06-6d85e8a7-5f5b-4211-b8b2-6d0527464158",
-     "nous": false
     },
     {
      "place": 3,
@@ -631,14 +631,14 @@
     {
      "place": 5,
      "equipe": "BRIONNE HB",
-     "points": 16,
-     "joue": 7,
+     "points": 17,
+     "joue": 8,
      "gagne": 4,
      "nul": 1,
-     "perdu": 2,
-     "bp": 217,
-     "bc": 204,
-     "diff": 13,
+     "perdu": 3,
+     "bp": 244,
+     "bc": 236,
+     "diff": 8,
      "logo": "2022-06-09-a89e51a6-938f-489a-9dce-61e11554a95c",
      "nous": false
     },
@@ -767,7 +767,7 @@
    "coupe": false,
    "phase": "-17 MASCULINS CHAMPIONNAT 76 - PHASE 1 - BRASSAGE",
    "poule": "POULE UNIQUE",
-   "majFFHB": "2026-12-05 17:21:40.000",
+   "majFFHB": "2026-12-06 06:53:17.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/17-masculins-championnat-76-32963/equipe-2217122/",
    "rang": 2,
    "classement": [
