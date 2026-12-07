@@ -6,7 +6,7 @@
   "clubLogo": "2024-08-21-58a11b0c-1d13-4285-a9f6-899cae5a14e2",
   "equipes": 16,
   "matchs": 91,
-  "majSite": "2026-12-06T18:00:14.119Z"
+  "majSite": "2026-12-07T00:24:30.213Z"
  },
  "equipes": [
   {
@@ -137,7 +137,7 @@
    "coupe": false,
    "phase": "-11 MASCULINS CHAMPIONNAT 76 - PHASE 1 - BRASSAGE DEBUTANT",
    "poule": "POULE 7",
-   "majFFHB": "2026-12-06 11:31:18.000",
+   "majFFHB": "2026-12-06 18:24:16.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/11-masculins-championnat-76-33077/equipe-2216717/",
    "rang": 1,
    "classement": [
@@ -224,7 +224,7 @@
    "coupe": false,
    "phase": "-15 MASCULINS CHAMPIONNAT 76 - PHASE 1 - BRASSAGE",
    "poule": "POULE 6",
-   "majFFHB": "2026-12-06 12:16:17.000",
+   "majFFHB": "2026-12-06 18:24:32.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/15-masculins-championnat-76-32964/equipe-2217046/",
    "rang": 1,
    "classement": [
@@ -245,14 +245,14 @@
     {
      "place": 2,
      "equipe": "MONTVILLE HB 2",
-     "points": 7,
-     "joue": 3,
+     "points": 8,
+     "joue": 4,
      "gagne": 2,
      "nul": 0,
-     "perdu": 1,
-     "bp": 88,
-     "bc": 79,
-     "diff": 9,
+     "perdu": 2,
+     "bp": 123,
+     "bc": 115,
+     "diff": 8,
      "logo": "2023-02-26-3f9113b4-9f9d-44b4-9063-e8ec9d1b2716",
      "nous": false
     },
@@ -273,14 +273,14 @@
     {
      "place": 4,
      "equipe": "ES AUMALE 2",
-     "points": 3,
-     "joue": 3,
-     "gagne": 0,
+     "points": 6,
+     "joue": 4,
+     "gagne": 1,
      "nul": 0,
      "perdu": 3,
-     "bp": 82,
-     "bc": 102,
-     "diff": -20,
+     "bp": 118,
+     "bc": 137,
+     "diff": -19,
      "logo": "2024-08-06-5a0e50a5-357f-44d5-8b85-7e73fa0ce160",
      "nous": false
     }
@@ -311,7 +311,7 @@
    "coupe": false,
    "phase": "-13 MASCULINS CHAMPIONNAT 76 - PHASE 1 - BRASSAGE CONFIRME",
    "poule": "POULE 3",
-   "majFFHB": "2026-12-06 00:10:49.000",
+   "majFFHB": "2026-12-06 18:24:26.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/13-masculins-championnat-76-32965/equipe-2216791/",
    "rang": 2,
    "classement": [
@@ -384,7 +384,7 @@
    "coupe": false,
    "phase": "+16 1ERE DIV MASCULINE 76",
    "poule": "POULE UNIQUE",
-   "majFFHB": "2026-12-06 06:57:57.000",
+   "majFFHB": "2026-12-06 17:46:21.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/16-1ere-div-masculine-76-32853/equipe-2168398/",
    "rang": 9,
    "classement": [
@@ -568,7 +568,7 @@
    "coupe": false,
    "phase": "+16ANS MASCULIN HONNEUR",
    "poule": "POULE C",
-   "majFFHB": "2026-12-06 07:02:43.000",
+   "majFFHB": "2026-12-06 22:42:30.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/16ans-masculin-honneur-32322/equipe-2118211/",
    "rang": 2,
    "classement": [
@@ -644,6 +644,20 @@
     },
     {
      "place": 6,
+     "equipe": "DEVILLE MAROMME HB 2",
+     "points": 15,
+     "joue": 8,
+     "gagne": 3,
+     "nul": 1,
+     "perdu": 4,
+     "bp": 255,
+     "bc": 273,
+     "diff": -18,
+     "logo": "2024-07-08-5c1e1e14-d7a1-4309-ac17-e5f0061d8a51",
+     "nous": false
+    },
+    {
+     "place": 7,
      "equipe": "E LILLEBONNE GRAVENCHON GONFREVILLE 2",
      "points": 15,
      "joue": 8,
@@ -657,7 +671,7 @@
      "nous": false
     },
     {
-     "place": 7,
+     "place": 8,
      "equipe": "HBC ROUMOIS 2",
      "points": 14,
      "joue": 8,
@@ -668,20 +682,6 @@
      "bc": 224,
      "diff": 2,
      "logo": "2023-07-11-94daab80-28d8-4ce6-8431-b361e8b54e5a",
-     "nous": false
-    },
-    {
-     "place": 8,
-     "equipe": "DEVILLE MAROMME HB 2",
-     "points": 14,
-     "joue": 7,
-     "gagne": 3,
-     "nul": 1,
-     "perdu": 3,
-     "bp": 220,
-     "bc": 236,
-     "diff": -16,
-     "logo": "2024-07-08-5c1e1e14-d7a1-4309-ac17-e5f0061d8a51",
      "nous": false
     },
     {
@@ -700,6 +700,20 @@
     },
     {
      "place": 10,
+     "equipe": "A MALAUNAY/LE HOULME HB",
+     "points": 12,
+     "joue": 8,
+     "gagne": 2,
+     "nul": 0,
+     "perdu": 6,
+     "bp": 225,
+     "bc": 257,
+     "diff": -32,
+     "logo": "2025-01-06-013f856f-816b-49de-829c-366af741d914",
+     "nous": false
+    },
+    {
+     "place": 11,
      "equipe": "STADE VALERIQUAIS HB 3",
      "points": 11,
      "joue": 8,
@@ -710,20 +724,6 @@
      "bc": 277,
      "diff": -76,
      "logo": "2024-06-18-34c61746-9d2e-4791-8d79-ffecb122cb48",
-     "nous": false
-    },
-    {
-     "place": 11,
-     "equipe": "A MALAUNAY/LE HOULME HB",
-     "points": 9,
-     "joue": 7,
-     "gagne": 1,
-     "nul": 0,
-     "perdu": 6,
-     "bp": 188,
-     "bc": 222,
-     "diff": -34,
-     "logo": "2025-01-06-013f856f-816b-49de-829c-366af741d914",
      "nous": false
     },
     {
@@ -767,7 +767,7 @@
    "coupe": false,
    "phase": "-17 MASCULINS CHAMPIONNAT 76 - PHASE 1 - BRASSAGE",
    "poule": "POULE UNIQUE",
-   "majFFHB": "2026-12-06 06:53:17.000",
+   "majFFHB": "2026-12-06 15:29:16.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/17-masculins-championnat-76-32963/equipe-2217122/",
    "rang": 2,
    "classement": [
