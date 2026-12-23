@@ -6,7 +6,7 @@
   "clubLogo": "2024-08-21-58a11b0c-1d13-4285-a9f6-899cae5a14e2",
   "equipes": 16,
   "matchs": 91,
-  "majSite": "2026-12-17T19:48:49.235Z"
+  "majSite": "2026-12-23T01:29:12.517Z"
  },
  "equipes": [
   {
@@ -200,21 +200,6 @@
    ]
   },
   {
-   "id": "2175652",
-   "nom": "E BONSECOURS/BELBEUF (-15M DEP)",
-   "categorie": "-15 M",
-   "competition": "-15 MASCULINS CHAMPIONNAT 76",
-   "niveau": "Départemental",
-   "organisateur": "COMITE DE SEINE MARITIME",
-   "coupe": false,
-   "phase": "-15 MASCULINS CHAMPIONNAT 76 - PHASE PREPARATOIRE",
-   "poule": "POULE 3",
-   "majFFHB": "2026-10-23 17:19:39.000",
-   "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/15-masculins-championnat-76-32964/equipe-2175652/",
-   "rang": null,
-   "classement": []
-  },
-  {
    "id": "2217046",
    "nom": "E BONSECOURS/BELBEUF",
    "categorie": "-15 M",
@@ -285,6 +270,21 @@
      "nous": false
     }
    ]
+  },
+  {
+   "id": "2175652",
+   "nom": "E BONSECOURS/BELBEUF (-15M DEP)",
+   "categorie": "-15 M",
+   "competition": "-15 MASCULINS CHAMPIONNAT 76",
+   "niveau": "Départemental",
+   "organisateur": "COMITE DE SEINE MARITIME",
+   "coupe": false,
+   "phase": "-15 MASCULINS CHAMPIONNAT 76 - PHASE PREPARATOIRE",
+   "poule": "POULE 3",
+   "majFFHB": "2026-10-23 17:19:39.000",
+   "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/15-masculins-championnat-76-32964/equipe-2175652/",
+   "rang": null,
+   "classement": []
   },
   {
    "id": "2175882",
