@@ -6,12 +6,12 @@
   "clubLogo": "2024-08-21-58a11b0c-1d13-4285-a9f6-899cae5a14e2",
   "equipes": 21,
   "matchs": 130,
-  "majSite": "2026-12-25T01:28:18.690Z"
+  "majSite": "2026-12-25T10:49:21.186Z"
  },
  "equipes": [
   {
    "id": "2256125",
-   "nom": "E BONSECOURS/BELBEUF",
+   "nom": "E BONSECOURS/BELBEUF (-13M DEP)",
    "categorie": "-13 M",
    "competition": "-13 MASCULINS COUPE 76",
    "niveau": "Départemental",
@@ -26,7 +26,7 @@
   },
   {
    "id": "2208364",
-   "nom": "E BONSECOURS/BELBEUF",
+   "nom": "E BONSECOURS/BELBEUF (-13M DEP)",
    "categorie": "-13 M",
    "competition": "-13 MASCULINS COUPE 76",
    "niveau": "Départemental",
@@ -503,7 +503,7 @@
   },
   {
    "id": "2175882",
-   "nom": "E BONSECOURS/BELBEUF",
+   "nom": "E BONSECOURS/BELBEUF (-13M DEP)",
    "categorie": "-13 M",
    "competition": "-13 MASCULINS CHAMPIONNAT 76",
    "niveau": "Départemental",
@@ -518,7 +518,7 @@
   },
   {
    "id": "2216791",
-   "nom": "E BONSECOURS/BELBEUF",
+   "nom": "E BONSECOURS/BELBEUF (-13M DEP)",
    "categorie": "-13 M",
    "competition": "-13 MASCULINS CHAMPIONNAT 76",
    "niveau": "Départemental",
@@ -576,8 +576,8 @@
   },
   {
    "id": "2256604",
-   "nom": "E BONSECOURS/BELBEUF 1",
-   "categorie": "-13 M 1",
+   "nom": "E BONSECOURS/BELBEUF (-13M DEP)",
+   "categorie": "-13 M",
    "competition": "-13 MASCULINS CHAMPIONNAT 76",
    "niveau": "Départemental",
    "organisateur": "COMITE DE SEINE MARITIME",
@@ -662,8 +662,8 @@
   },
   {
    "id": "2256680",
-   "nom": "E BONSECOURS/BELBEUF 2",
-   "categorie": "-13 M 2",
+   "nom": "E BONSECOURS/BELBEUF (-13M DEP)",
+   "categorie": "-13 M",
    "competition": "-13 MASCULINS CHAMPIONNAT 76",
    "niveau": "Départemental",
    "organisateur": "COMITE DE SEINE MARITIME",
@@ -1153,7 +1153,7 @@
    "coupe": true,
    "phase": "CDF REG MAS (2° TOUR)",
    "poule": "2° TOUR",
-   "majFFHB": "2026-12-23 06:32:45.000",
+   "majFFHB": "2026-12-25 06:47:35.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/coupe-de-france/coupe-de-france-caisse-d-epargne-regionale-masculine-2026-2027-32662/equipe-2220592/",
    "rang": null,
    "classement": []
@@ -1333,7 +1333,7 @@
   },
   {
    "id": "2707017",
-   "equipe": "2216791",
+   "equipe": "2256680",
    "journee": 1,
    "date": "2026-09-19T16:00:00+02:00",
    "dom": false,
@@ -1403,7 +1403,7 @@
   },
   {
    "id": "2707018",
-   "equipe": "2216791",
+   "equipe": "2256680",
    "journee": 2,
    "date": "2026-09-26T15:45:00+02:00",
    "dom": true,
@@ -1473,7 +1473,7 @@
   },
   {
    "id": "2707021",
-   "equipe": "2216791",
+   "equipe": "2256680",
    "journee": 3,
    "date": "2026-10-03T15:00:00+02:00",
    "dom": true,
@@ -1669,7 +1669,7 @@
   },
   {
    "id": "2756495",
-   "equipe": "2216791",
+   "equipe": "2256680",
    "journee": 1,
    "date": "2026-11-07T17:45:00+01:00",
    "dom": false,
@@ -1809,7 +1809,7 @@
   },
   {
    "id": "2756499",
-   "equipe": "2216791",
+   "equipe": "2256680",
    "journee": 3,
    "date": "2026-11-21T16:00:00+01:00",
    "dom": true,
@@ -1907,7 +1907,7 @@
   },
   {
    "id": "2756501",
-   "equipe": "2216791",
+   "equipe": "2256680",
    "journee": 4,
    "date": "2026-12-05T15:15:00+01:00",
    "dom": true,
@@ -2047,7 +2047,7 @@
   },
   {
    "id": "2756505",
-   "equipe": "2216791",
+   "equipe": "2256680",
    "journee": 6,
    "date": "2026-12-19T16:15:00+01:00",
    "dom": false,
@@ -2099,6 +2099,17 @@
    "forfait": null
   },
   {
+   "id": "2835330",
+   "equipe": "2208537",
+   "journee": 1,
+   "date": "2027-01-09T14:15:00+01:00",
+   "dom": true,
+   "adv": "STADE SOTTEVILLAIS CC",
+   "advLogo": "2024-09-09-ae80bd85-d169-494c-b241-4fa2c62a4f8c",
+   "score": null,
+   "forfait": null
+  },
+  {
    "id": "2690759",
    "equipe": "2168398",
    "journee": 10,
@@ -2117,6 +2128,50 @@
    "dom": true,
    "adv": "E VAL DE REUIL LOUVIERS HB 2",
    "advLogo": "2019-09-06-6d85e8a7-5f5b-4211-b8b2-6d0527464158",
+   "score": null,
+   "forfait": null
+  },
+  {
+   "id": "2836465",
+   "equipe": "2256514",
+   "journee": 1,
+   "date": "2027-01-16T14:15:00+01:00",
+   "dom": true,
+   "adv": "GCO BIHOREL 4",
+   "advLogo": "2021-07-12-0391a4cd-f5f8-4e97-83c6-5df417264f8a",
+   "score": null,
+   "forfait": null
+  },
+  {
+   "id": "2836869",
+   "equipe": "2256680",
+   "journee": 1,
+   "date": "2027-01-16T15:15:00+01:00",
+   "dom": true,
+   "adv": "RC BOLBEC 1",
+   "advLogo": "2018-06-14-69f86b4a-e5a4-4b0f-b207-70cd6fd0efa0",
+   "score": null,
+   "forfait": null
+  },
+  {
+   "id": "2757231",
+   "equipe": "2175424",
+   "journee": 7,
+   "date": "2027-01-16T16:30:00+01:00",
+   "dom": true,
+   "adv": "CJ DOUDEVILLE",
+   "advLogo": "2023-09-12-ce440a5e-4a0a-4983-a042-4681b1dd89fa",
+   "score": null,
+   "forfait": null
+  },
+  {
+   "id": "2836269",
+   "equipe": "2256458",
+   "journee": 1,
+   "date": "2027-01-16T18:00:00+01:00",
+   "dom": true,
+   "adv": "ES AUMALE 1",
+   "advLogo": "2024-08-06-5a0e50a5-357f-44d5-8b85-7e73fa0ce160",
    "score": null,
    "forfait": null
   },
@@ -2143,6 +2198,39 @@
    "forfait": null
   },
   {
+   "id": "2837094",
+   "equipe": "2256680",
+   "journee": 2,
+   "date": "2027-01-30T15:00:00+01:00",
+   "dom": true,
+   "adv": "NEUFCHATEL HB 2",
+   "advLogo": "2026-06-22-36842938-700d-46fb-af77-aaf94ce767c4",
+   "score": null,
+   "forfait": null
+  },
+  {
+   "id": "2690769",
+   "equipe": "2168398",
+   "journee": 12,
+   "date": "2027-01-30T18:00:00+01:00",
+   "dom": true,
+   "adv": "MONTIVILLIERS HB 2",
+   "advLogo": "2020-09-16-febae6f6-8b91-4c57-ab92-cd1119ca5ab0",
+   "score": null,
+   "forfait": null
+  },
+  {
+   "id": "2622854",
+   "equipe": "2118211",
+   "journee": 12,
+   "date": "2027-01-30T20:00:00+01:00",
+   "dom": true,
+   "adv": "DEVILLE MAROMME HB 2",
+   "advLogo": "2024-07-08-5c1e1e14-d7a1-4309-ac17-e5f0061d8a51",
+   "score": null,
+   "forfait": null
+  },
+  {
    "id": "2690809",
    "equipe": "2168398",
    "journee": 18,
@@ -2161,50 +2249,6 @@
    "dom": false,
    "adv": "MONTVILLE HB",
    "advLogo": "2023-02-26-3f9113b4-9f9d-44b4-9063-e8ec9d1b2716",
-   "score": null,
-   "forfait": null
-  },
-  {
-   "id": "2835330",
-   "equipe": "2208537",
-   "journee": 1,
-   "date": null,
-   "dom": true,
-   "adv": "STADE SOTTEVILLAIS CC",
-   "advLogo": "2024-09-09-ae80bd85-d169-494c-b241-4fa2c62a4f8c",
-   "score": null,
-   "forfait": null
-  },
-  {
-   "id": "2836465",
-   "equipe": "2256514",
-   "journee": 1,
-   "date": null,
-   "dom": true,
-   "adv": "GCO BIHOREL 4",
-   "advLogo": "2021-07-12-0391a4cd-f5f8-4e97-83c6-5df417264f8a",
-   "score": null,
-   "forfait": null
-  },
-  {
-   "id": "2836269",
-   "equipe": "2256458",
-   "journee": 1,
-   "date": null,
-   "dom": true,
-   "adv": "ES AUMALE 1",
-   "advLogo": "2024-08-06-5a0e50a5-357f-44d5-8b85-7e73fa0ce160",
-   "score": null,
-   "forfait": null
-  },
-  {
-   "id": "2836869",
-   "equipe": "2256604",
-   "journee": 1,
-   "date": null,
-   "dom": true,
-   "adv": "RC BOLBEC 1",
-   "advLogo": "2018-06-14-69f86b4a-e5a4-4b0f-b207-70cd6fd0efa0",
    "score": null,
    "forfait": null
   },
@@ -2243,23 +2287,12 @@
   },
   {
    "id": "2836873",
-   "equipe": "2256604",
+   "equipe": "2256680",
    "journee": 2,
    "date": null,
    "dom": false,
    "adv": "ES AUMALE",
    "advLogo": "2024-08-06-5a0e50a5-357f-44d5-8b85-7e73fa0ce160",
-   "score": null,
-   "forfait": null
-  },
-  {
-   "id": "2837094",
-   "equipe": "2256680",
-   "journee": 2,
-   "date": null,
-   "dom": true,
-   "adv": "NEUFCHATEL HB 2",
-   "advLogo": "2026-06-22-36842938-700d-46fb-af77-aaf94ce767c4",
    "score": null,
    "forfait": null
   },
@@ -2287,7 +2320,7 @@
   },
   {
    "id": "2836877",
-   "equipe": "2256604",
+   "equipe": "2256680",
    "journee": 3,
    "date": null,
    "dom": true,
@@ -2331,7 +2364,7 @@
   },
   {
    "id": "2836879",
-   "equipe": "2256604",
+   "equipe": "2256680",
    "journee": 4,
    "date": null,
    "dom": true,
@@ -2408,7 +2441,7 @@
   },
   {
    "id": "2836884",
-   "equipe": "2256604",
+   "equipe": "2256680",
    "journee": 6,
    "date": null,
    "dom": false,
@@ -2452,7 +2485,7 @@
   },
   {
    "id": "2836888",
-   "equipe": "2256604",
+   "equipe": "2256680",
    "journee": 7,
    "date": null,
    "dom": true,
@@ -2469,17 +2502,6 @@
    "dom": false,
    "adv": "NEUFCHATEL HB 2",
    "advLogo": "2026-06-22-36842938-700d-46fb-af77-aaf94ce767c4",
-   "score": null,
-   "forfait": null
-  },
-  {
-   "id": "2757231",
-   "equipe": "2175424",
-   "journee": 7,
-   "date": null,
-   "dom": true,
-   "adv": "CJ DOUDEVILLE",
-   "advLogo": "2023-09-12-ce440a5e-4a0a-4983-a042-4681b1dd89fa",
    "score": null,
    "forfait": null
   },
@@ -2507,7 +2529,7 @@
   },
   {
    "id": "2836892",
-   "equipe": "2256604",
+   "equipe": "2256680",
    "journee": 8,
    "date": null,
    "dom": false,
@@ -2551,7 +2573,7 @@
   },
   {
    "id": "2836894",
-   "equipe": "2256604",
+   "equipe": "2256680",
    "journee": 9,
    "date": null,
    "dom": false,
@@ -2634,28 +2656,6 @@
    "dom": true,
    "adv": "HBC LONDINIERES",
    "advLogo": "2025-07-09-6fe969ae-4201-4036-86b9-f31635f86a8c",
-   "score": null,
-   "forfait": null
-  },
-  {
-   "id": "2690769",
-   "equipe": "2168398",
-   "journee": 12,
-   "date": null,
-   "dom": true,
-   "adv": "MONTIVILLIERS HB 2",
-   "advLogo": "2020-09-16-febae6f6-8b91-4c57-ab92-cd1119ca5ab0",
-   "score": null,
-   "forfait": null
-  },
-  {
-   "id": "2622854",
-   "equipe": "2118211",
-   "journee": 12,
-   "date": null,
-   "dom": true,
-   "adv": "DEVILLE MAROMME HB 2",
-   "advLogo": "2024-07-08-5c1e1e14-d7a1-4309-ac17-e5f0061d8a51",
    "score": null,
    "forfait": null
   },
