@@ -6,7 +6,7 @@
   "clubLogo": "2024-08-21-58a11b0c-1d13-4285-a9f6-899cae5a14e2",
   "equipes": 21,
   "matchs": 130,
-  "majSite": "2026-12-25T10:49:21.186Z"
+  "majSite": "2026-12-25T18:51:26.432Z"
  },
  "equipes": [
   {
@@ -19,7 +19,7 @@
    "coupe": true,
    "phase": "-13 MASCULINS COUPE 76 - TOUR 2",
    "poule": "TROPHEE G.SENCE",
-   "majFFHB": "2026-12-24 11:18:53.000",
+   "majFFHB": "2026-12-25 10:46:37.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/13-masculins-coupe-76-33487/equipe-2256125/",
    "rang": null,
    "classement": []
@@ -34,13 +34,13 @@
    "coupe": true,
    "phase": "-13 MASCULINS COUPE 76 - TOUR 1 (TOURNOIS)",
    "poule": "TOUR 1 - TOURNOI 2",
-   "majFFHB": "2026-11-17 19:47:32.000",
+   "majFFHB": "2026-12-25 10:46:37.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/13-masculins-coupe-76-33487/equipe-2208364/",
    "rang": 1,
    "classement": [
     {
      "place": 1,
-     "equipe": "E BONSECOURS/BELBEUF",
+     "equipe": "E BONSECOURS/BELBEUF (-13M DEP)",
      "points": 6,
      "joue": 2,
      "gagne": 2,
@@ -107,7 +107,7 @@
    "coupe": true,
    "phase": "-11 MASCULINS COUPE 76 - TOUR 2",
    "poule": "TROPHEE G.SENCE",
-   "majFFHB": "2026-12-23 19:39:16.000",
+   "majFFHB": "2026-12-25 10:41:57.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/11-masculins-coupe-76-33488/equipe-2255905/",
    "rang": null,
    "classement": []
@@ -224,7 +224,7 @@
    "coupe": false,
    "phase": "-11 MASCULINS CHAMPIONNAT 76 - PHASE 2 - PRE-EXCELLENCE",
    "poule": "POULE 1",
-   "majFFHB": "2026-12-24 00:01:01.000",
+   "majFFHB": "2026-12-25 10:50:06.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/11-masculins-championnat-76-33077/equipe-2256514/",
    "rang": 5,
    "classement": [
@@ -411,7 +411,7 @@
    "coupe": false,
    "phase": "-15 MASCULINS CHAMPIONNAT 76 - PHASE 2 - EXCELLENCE",
    "poule": "POULE 2",
-   "majFFHB": "2026-12-24 00:00:32.000",
+   "majFFHB": "2026-12-25 10:45:16.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/15-masculins-championnat-76-32964/equipe-2256458/",
    "rang": 2,
    "classement": [
@@ -511,7 +511,7 @@
    "coupe": false,
    "phase": "-13 MASCULINS CHAMPIONNAT 76 - PHASE PREPARATOIRE",
    "poule": "POULE 5",
-   "majFFHB": "2026-10-22 12:29:41.000",
+   "majFFHB": "2026-12-25 10:46:37.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/13-masculins-championnat-76-32965/equipe-2175882/",
    "rang": null,
    "classement": []
@@ -526,7 +526,7 @@
    "coupe": false,
    "phase": "-13 MASCULINS CHAMPIONNAT 76 - PHASE 1 - BRASSAGE CONFIRME",
    "poule": "POULE 3",
-   "majFFHB": "2026-12-20 15:36:19.000",
+   "majFFHB": "2026-12-25 10:46:37.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/13-masculins-championnat-76-32965/equipe-2216791/",
    "rang": 2,
    "classement": [
@@ -546,7 +546,7 @@
     },
     {
      "place": 2,
-     "equipe": "E BONSECOURS/BELBEUF",
+     "equipe": "E BONSECOURS/BELBEUF (-13M DEP)",
      "points": 9,
      "joue": 4,
      "gagne": 2,
@@ -584,7 +584,7 @@
    "coupe": false,
    "phase": "-13 MASCULINS CHAMPIONNAT 76 - PHASE 2 - EXCELLENCE",
    "poule": "POULE 2",
-   "majFFHB": "2026-12-24 01:00:24.000",
+   "majFFHB": "2026-12-25 10:48:57.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/13-masculins-championnat-76-32965/equipe-2256604/",
    "rang": 4,
    "classement": [
@@ -632,7 +632,7 @@
     },
     {
      "place": 4,
-     "equipe": "E BONSECOURS/BELBEUF 1",
+     "equipe": "E BONSECOURS/BELBEUF (-13M DEP)",
      "points": 0,
      "joue": 0,
      "gagne": 0,
@@ -670,7 +670,7 @@
    "coupe": false,
    "phase": "-13 MASCULINS CHAMPIONNAT 76 - PHASE 2 - HONNEUR",
    "poule": "POULE 3",
-   "majFFHB": "2026-12-24 12:53:56.000",
+   "majFFHB": "2026-12-25 10:59:04.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/13-masculins-championnat-76-32965/equipe-2256680/",
    "rang": 2,
    "classement": [
@@ -690,7 +690,7 @@
     },
     {
      "place": 2,
-     "equipe": "E BONSECOURS/BELBEUF 2",
+     "equipe": "E BONSECOURS/BELBEUF (-13M DEP)",
      "points": 0,
      "joue": 0,
      "gagne": 0,
@@ -785,7 +785,7 @@
    "coupe": false,
    "phase": "+16 1ERE DIV MASCULINE 76",
    "poule": "POULE UNIQUE",
-   "majFFHB": "2026-12-24 13:13:37.000",
+   "majFFHB": "2026-12-25 10:55:06.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/16-1ere-div-masculine-76-32853/equipe-2168398/",
    "rang": 9,
    "classement": [
@@ -969,7 +969,7 @@
    "coupe": false,
    "phase": "+16ANS MASCULIN HONNEUR",
    "poule": "POULE C",
-   "majFFHB": "2026-12-24 06:27:37.000",
+   "majFFHB": "2026-12-25 10:54:12.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/16ans-masculin-honneur-32322/equipe-2118211/",
    "rang": 2,
    "classement": [
@@ -1168,7 +1168,7 @@
    "coupe": false,
    "phase": "-17 MASCULINS CHAMPIONNAT 76 - PHASE 1 - BRASSAGE",
    "poule": "POULE UNIQUE",
-   "majFFHB": "2026-12-23 14:59:04.000",
+   "majFFHB": "2026-12-25 10:43:24.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/17-masculins-championnat-76-32963/equipe-2217122/",
    "rang": 2,
    "classement": [
