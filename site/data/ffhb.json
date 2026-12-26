@@ -6,7 +6,7 @@
   "clubLogo": "2024-08-21-58a11b0c-1d13-4285-a9f6-899cae5a14e2",
   "equipes": 21,
   "matchs": 130,
-  "majSite": "2026-12-25T18:51:26.432Z"
+  "majSite": "2026-12-26T17:45:23.307Z"
  },
  "equipes": [
   {
@@ -19,7 +19,7 @@
    "coupe": true,
    "phase": "-13 MASCULINS COUPE 76 - TOUR 2",
    "poule": "TROPHEE G.SENCE",
-   "majFFHB": "2026-12-25 10:46:37.000",
+   "majFFHB": "2026-12-26 13:56:56.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/13-masculins-coupe-76-33487/equipe-2256125/",
    "rang": null,
    "classement": []
@@ -107,7 +107,7 @@
    "coupe": true,
    "phase": "-11 MASCULINS COUPE 76 - TOUR 2",
    "poule": "TROPHEE G.SENCE",
-   "majFFHB": "2026-12-25 10:41:57.000",
+   "majFFHB": "2026-12-26 16:05:36.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/11-masculins-coupe-76-33488/equipe-2255905/",
    "rang": null,
    "classement": []
@@ -670,7 +670,7 @@
    "coupe": false,
    "phase": "-13 MASCULINS CHAMPIONNAT 76 - PHASE 2 - HONNEUR",
    "poule": "POULE 3",
-   "majFFHB": "2026-12-25 10:59:04.000",
+   "majFFHB": "2026-12-26 13:52:50.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/13-masculins-championnat-76-32965/equipe-2256680/",
    "rang": 2,
    "classement": [
@@ -770,7 +770,7 @@
    "coupe": true,
    "phase": "-17 MASCULINS COUPE 76 - TOUR 2",
    "poule": "CONSOLANTE",
-   "majFFHB": "2026-12-24 18:38:16.000",
+   "majFFHB": "2026-12-26 13:58:24.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/17-masculins-coupe-76-33484/equipe-2256260/",
    "rang": null,
    "classement": []
@@ -969,7 +969,7 @@
    "coupe": false,
    "phase": "+16ANS MASCULIN HONNEUR",
    "poule": "POULE C",
-   "majFFHB": "2026-12-25 10:54:12.000",
+   "majFFHB": "2026-12-26 11:41:59.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/16ans-masculin-honneur-32322/equipe-2118211/",
    "rang": 2,
    "classement": [
@@ -1168,7 +1168,7 @@
    "coupe": false,
    "phase": "-17 MASCULINS CHAMPIONNAT 76 - PHASE 1 - BRASSAGE",
    "poule": "POULE UNIQUE",
-   "majFFHB": "2026-12-25 10:43:24.000",
+   "majFFHB": "2026-12-26 14:15:38.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/17-masculins-championnat-76-32963/equipe-2217122/",
    "rang": 2,
    "classement": [
