@@ -6,7 +6,7 @@
   "clubLogo": "2024-08-21-58a11b0c-1d13-4285-a9f6-899cae5a14e2",
   "equipes": 21,
   "matchs": 130,
-  "majSite": "2026-12-28T11:54:18.051Z"
+  "majSite": "2026-12-28T22:44:21.931Z"
  },
  "equipes": [
   {
@@ -19,7 +19,7 @@
    "coupe": true,
    "phase": "-13 MASCULINS COUPE 76 - TOUR 2",
    "poule": "TROPHEE G.SENCE",
-   "majFFHB": "2026-12-27 19:50:31.000",
+   "majFFHB": "2026-12-28 16:02:57.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/13-masculins-coupe-76-33487/equipe-2256125/",
    "rang": null,
    "classement": []
@@ -92,7 +92,7 @@
    "coupe": true,
    "phase": "-15 MASCULINS COUPE 76 - TOUR 2",
    "poule": "TROPHEE G.SENCE",
-   "majFFHB": "2026-12-23 18:52:56.000",
+   "majFFHB": "2026-12-28 16:04:04.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/15-masculins-coupe-76-33486/equipe-2256193/",
    "rang": null,
    "classement": []
@@ -107,7 +107,7 @@
    "coupe": true,
    "phase": "-11 MASCULINS COUPE 76 - TOUR 2",
    "poule": "TROPHEE G.SENCE",
-   "majFFHB": "2026-12-26 16:05:36.000",
+   "majFFHB": "2026-12-28 18:51:02.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/11-masculins-coupe-76-33488/equipe-2255905/",
    "rang": null,
    "classement": []
@@ -224,7 +224,7 @@
    "coupe": false,
    "phase": "-11 MASCULINS CHAMPIONNAT 76 - PHASE 2 - PRE-EXCELLENCE",
    "poule": "POULE 1",
-   "majFFHB": "2026-12-26 17:43:39.000",
+   "majFFHB": "2026-12-28 19:43:48.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/11-masculins-championnat-76-33077/equipe-2256514/",
    "rang": 5,
    "classement": [
@@ -411,7 +411,7 @@
    "coupe": false,
    "phase": "-15 MASCULINS CHAMPIONNAT 76 - PHASE 2 - EXCELLENCE",
    "poule": "POULE 2",
-   "majFFHB": "2026-12-27 19:55:14.000",
+   "majFFHB": "2026-12-28 16:15:29.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/15-masculins-championnat-76-32964/equipe-2256458/",
    "rang": 2,
    "classement": [
@@ -584,7 +584,7 @@
    "coupe": false,
    "phase": "-13 MASCULINS CHAMPIONNAT 76 - PHASE 2 - EXCELLENCE",
    "poule": "POULE 2",
-   "majFFHB": "2026-12-27 19:56:42.000",
+   "majFFHB": "2026-12-28 19:44:57.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/13-masculins-championnat-76-32965/equipe-2256604/",
    "rang": 4,
    "classement": [
@@ -662,15 +662,15 @@
   },
   {
    "id": "2256680",
-   "nom": "E BONSECOURS/BELBEUF (-13M DEP)",
-   "categorie": "-13 M",
+   "nom": "E BONSECOURS/BELBEUF 2",
+   "categorie": "-13 M 2",
    "competition": "-13 MASCULINS CHAMPIONNAT 76",
    "niveau": "Départemental",
    "organisateur": "COMITE DE SEINE MARITIME",
    "coupe": false,
    "phase": "-13 MASCULINS CHAMPIONNAT 76 - PHASE 2 - HONNEUR",
    "poule": "POULE 3",
-   "majFFHB": "2026-12-28 09:54:09.000",
+   "majFFHB": "2026-12-28 18:50:52.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/13-masculins-championnat-76-32965/equipe-2256680/",
    "rang": 2,
    "classement": [
@@ -690,7 +690,7 @@
     },
     {
      "place": 2,
-     "equipe": "E BONSECOURS/BELBEUF (-13M DEP)",
+     "equipe": "E BONSECOURS/BELBEUF 2",
      "points": 0,
      "joue": 0,
      "gagne": 0,
@@ -770,7 +770,7 @@
    "coupe": true,
    "phase": "-17 MASCULINS COUPE 76 - TOUR 2",
    "poule": "CONSOLANTE",
-   "majFFHB": "2026-12-26 13:58:24.000",
+   "majFFHB": "2026-12-28 16:04:51.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/17-masculins-coupe-76-33484/equipe-2256260/",
    "rang": null,
    "classement": []
@@ -785,7 +785,7 @@
    "coupe": false,
    "phase": "+16 1ERE DIV MASCULINE 76",
    "poule": "POULE UNIQUE",
-   "majFFHB": "2026-12-28 10:14:45.000",
+   "majFFHB": "2026-12-28 12:36:29.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/16-1ere-div-masculine-76-32853/equipe-2168398/",
    "rang": 9,
    "classement": [
@@ -969,7 +969,7 @@
    "coupe": false,
    "phase": "+16ANS MASCULIN HONNEUR",
    "poule": "POULE C",
-   "majFFHB": "2026-12-28 11:16:34.000",
+   "majFFHB": "2026-12-28 18:04:46.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/16ans-masculin-honneur-32322/equipe-2118211/",
    "rang": 2,
    "classement": [
@@ -1168,7 +1168,7 @@
    "coupe": false,
    "phase": "-17 MASCULINS CHAMPIONNAT 76 - PHASE 1 - BRASSAGE",
    "poule": "POULE UNIQUE",
-   "majFFHB": "2026-12-26 14:15:38.000",
+   "majFFHB": "2026-12-28 19:42:39.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/17-masculins-championnat-76-32963/equipe-2217122/",
    "rang": 2,
    "classement": [
@@ -1333,7 +1333,7 @@
   },
   {
    "id": "2707017",
-   "equipe": "2256680",
+   "equipe": "2256604",
    "journee": 1,
    "date": "2026-09-19T16:00:00+02:00",
    "dom": false,
@@ -1403,7 +1403,7 @@
   },
   {
    "id": "2707018",
-   "equipe": "2256680",
+   "equipe": "2256604",
    "journee": 2,
    "date": "2026-09-26T15:45:00+02:00",
    "dom": true,
@@ -1473,7 +1473,7 @@
   },
   {
    "id": "2707021",
-   "equipe": "2256680",
+   "equipe": "2256604",
    "journee": 3,
    "date": "2026-10-03T15:00:00+02:00",
    "dom": true,
@@ -1669,7 +1669,7 @@
   },
   {
    "id": "2756495",
-   "equipe": "2256680",
+   "equipe": "2256604",
    "journee": 1,
    "date": "2026-11-07T17:45:00+01:00",
    "dom": false,
@@ -1809,7 +1809,7 @@
   },
   {
    "id": "2756499",
-   "equipe": "2256680",
+   "equipe": "2256604",
    "journee": 3,
    "date": "2026-11-21T16:00:00+01:00",
    "dom": true,
@@ -1907,7 +1907,7 @@
   },
   {
    "id": "2756501",
-   "equipe": "2256680",
+   "equipe": "2256604",
    "journee": 4,
    "date": "2026-12-05T15:15:00+01:00",
    "dom": true,
@@ -2047,7 +2047,7 @@
   },
   {
    "id": "2756505",
-   "equipe": "2256680",
+   "equipe": "2256604",
    "journee": 6,
    "date": "2026-12-19T16:15:00+01:00",
    "dom": false,
@@ -2144,7 +2144,7 @@
   },
   {
    "id": "2836869",
-   "equipe": "2256680",
+   "equipe": "2256604",
    "journee": 1,
    "date": "2027-01-16T15:15:00+01:00",
    "dom": true,
@@ -2287,7 +2287,7 @@
   },
   {
    "id": "2836873",
-   "equipe": "2256680",
+   "equipe": "2256604",
    "journee": 2,
    "date": null,
    "dom": false,
@@ -2320,7 +2320,7 @@
   },
   {
    "id": "2836877",
-   "equipe": "2256680",
+   "equipe": "2256604",
    "journee": 3,
    "date": null,
    "dom": true,
@@ -2364,7 +2364,7 @@
   },
   {
    "id": "2836879",
-   "equipe": "2256680",
+   "equipe": "2256604",
    "journee": 4,
    "date": null,
    "dom": true,
@@ -2441,7 +2441,7 @@
   },
   {
    "id": "2836884",
-   "equipe": "2256680",
+   "equipe": "2256604",
    "journee": 6,
    "date": null,
    "dom": false,
@@ -2485,7 +2485,7 @@
   },
   {
    "id": "2836888",
-   "equipe": "2256680",
+   "equipe": "2256604",
    "journee": 7,
    "date": null,
    "dom": true,
@@ -2529,7 +2529,7 @@
   },
   {
    "id": "2836892",
-   "equipe": "2256680",
+   "equipe": "2256604",
    "journee": 8,
    "date": null,
    "dom": false,
@@ -2573,7 +2573,7 @@
   },
   {
    "id": "2836894",
-   "equipe": "2256680",
+   "equipe": "2256604",
    "journee": 9,
    "date": null,
    "dom": false,
