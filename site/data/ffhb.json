@@ -6,7 +6,7 @@
   "clubLogo": "2024-08-21-58a11b0c-1d13-4285-a9f6-899cae5a14e2",
   "equipes": 21,
   "matchs": 130,
-  "majSite": "2026-12-29T17:25:09.348Z"
+  "majSite": "2026-12-30T19:56:07.039Z"
  },
  "equipes": [
   {
@@ -92,7 +92,7 @@
    "coupe": true,
    "phase": "-15 MASCULINS COUPE 76 - TOUR 2",
    "poule": "TROPHEE G.SENCE",
-   "majFFHB": "2026-12-28 16:04:04.000",
+   "majFFHB": "2026-12-30 19:25:21.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/15-masculins-coupe-76-33486/equipe-2256193/",
    "rang": null,
    "classement": []
@@ -107,7 +107,7 @@
    "coupe": true,
    "phase": "-11 MASCULINS COUPE 76 - TOUR 2",
    "poule": "TROPHEE G.SENCE",
-   "majFFHB": "2026-12-28 18:51:02.000",
+   "majFFHB": "2026-12-30 19:11:37.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/11-masculins-coupe-76-33488/equipe-2255905/",
    "rang": null,
    "classement": []
@@ -224,7 +224,7 @@
    "coupe": false,
    "phase": "-11 MASCULINS CHAMPIONNAT 76 - PHASE 2 - PRE-EXCELLENCE",
    "poule": "POULE 1",
-   "majFFHB": "2026-12-28 19:43:48.000",
+   "majFFHB": "2026-12-30 17:59:42.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/11-masculins-championnat-76-33077/equipe-2256514/",
    "rang": 5,
    "classement": [
@@ -411,7 +411,7 @@
    "coupe": false,
    "phase": "-15 MASCULINS CHAMPIONNAT 76 - PHASE 2 - EXCELLENCE",
    "poule": "POULE 2",
-   "majFFHB": "2026-12-29 15:01:13.000",
+   "majFFHB": "2026-12-30 13:07:43.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/15-masculins-championnat-76-32964/equipe-2256458/",
    "rang": 2,
    "classement": [
@@ -670,7 +670,7 @@
    "coupe": false,
    "phase": "-13 MASCULINS CHAMPIONNAT 76 - PHASE 2 - HONNEUR",
    "poule": "POULE 3",
-   "majFFHB": "2026-12-28 20:27:09.000",
+   "majFFHB": "2026-12-30 19:41:22.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/13-masculins-championnat-76-32965/equipe-2256680/",
    "rang": 2,
    "classement": [
@@ -770,7 +770,7 @@
    "coupe": true,
    "phase": "-17 MASCULINS COUPE 76 - TOUR 2",
    "poule": "CONSOLANTE",
-   "majFFHB": "2026-12-28 21:07:30.000",
+   "majFFHB": "2026-12-30 09:15:55.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/17-masculins-coupe-76-33484/equipe-2256260/",
    "rang": null,
    "classement": []
@@ -969,7 +969,7 @@
    "coupe": false,
    "phase": "+16ANS MASCULIN HONNEUR",
    "poule": "POULE C",
-   "majFFHB": "2026-12-29 13:31:17.000",
+   "majFFHB": "2026-12-30 19:40:31.000",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/16ans-masculin-honneur-32322/equipe-2118211/",
    "rang": 2,
    "classement": [
@@ -2231,6 +2231,17 @@
    "forfait": null
   },
   {
+   "id": "2836275",
+   "equipe": "2256458",
+   "journee": 3,
+   "date": "2027-02-06T16:30:00+01:00",
+   "dom": false,
+   "adv": "US FORGES LES EAUX",
+   "advLogo": "2016-06-23-e1230835-d94c-48cf-a8e1-ac3b9792e956",
+   "score": null,
+   "forfait": null
+  },
+  {
    "id": "2690809",
    "equipe": "2168398",
    "journee": 18,
@@ -2304,17 +2315,6 @@
    "dom": true,
    "adv": "AL CESAIRE LEVILLAIN HB",
    "advLogo": "2018-07-05-6372cae9-86c5-41b4-b778-fb47778d922c",
-   "score": null,
-   "forfait": null
-  },
-  {
-   "id": "2836275",
-   "equipe": "2256458",
-   "journee": 3,
-   "date": null,
-   "dom": false,
-   "adv": "US FORGES LES EAUX",
-   "advLogo": "2016-06-23-e1230835-d94c-48cf-a8e1-ac3b9792e956",
    "score": null,
    "forfait": null
   },
